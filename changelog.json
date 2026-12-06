@@ -1,5 +1,32 @@
 [
   {
+    "version": "v1.1.2",
+    "date": "2026-12-06",
+    "changes": [
+      "Add disable paimon barrier feature",
+      "Disable sort for custom teleport",
+      "Auto seeliet is fixed and improved",
+      "Fix auto tree farm",
+      "Fix crash when changing player profile",
+      "Refactor movement blocking and input handling",
+      "Add always crit and auto weakspot features",
+      "Fixed many issues with no_clip, Added disable collision option",
+      "Add hotkey icons and popups to each feature",
+      "Fix DeductStaminaHandler hook issue",
+      "Fix const modifer for all travelers and lisa",
+      "Added combat property to stat modifier",
+      "Auto claim daily commissions (also auto complete using encounter points)",
+      "Add AutoQuest feature (DO NOT REPORT BUGS ABOUT THIS FEATURE)",
+      "After Teleport avatar will freezee until a movement is detected",
+      "Snap camera to avatar position after teleport",
+      "Added IK suppression during NoClip"
+    ],
+    "checksums": {
+      "breezi.dll": "d8e93a7d9e0249e7d921b170f47be2516b4cce2eddca3be9222640f343cf8278",
+      "breezi.exe": "d8b017f480590cfc5141016586b974196d1029b63f44dafc629dab856a5191c6"
+    }
+  },
+  {
     "version": "v1.1.1",
     "date": "2026-11-15",
     "changes": [
