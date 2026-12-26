@@ -1,5 +1,21 @@
 [
   {
+    "version": "v1.2.0",
+    "date": "2026-12-26",
+    "changes": [
+      "HP based killaura/multihit",
+      "Added AutoAbyss feature",
+      "Added Unity Explorer",
+      "Rework AutoDestroy",
+      "AutoPuzzle now removes storm barrier",
+      "Update for 7.3"
+    ],
+    "checksums": {
+      "breezi.dll": "c6353dc0c00d12f0f85dccc17ae4c91147845a615830d868da50398be6755813",
+      "breezi.exe": "a0d6fdc658072089a13ffe41c0c0f56bf71ed267f60663e7054fc5e84cb7c666"
+    }
+  },
+  {
     "version": "v1.1.2",
     "date": "2026-12-06",
     "changes": [
